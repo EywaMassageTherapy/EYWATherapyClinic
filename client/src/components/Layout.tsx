@@ -108,7 +108,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <div className="space-y-3 text-primary-foreground/80 font-light">
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 mt-0.5 shrink-0" />
-                <p>Unit 2 – 522 South Dogwood Street<br />Campbell River, BC V9W 6Y7</p>
+                <p>Unit 2 – 522 South Dogwood Street<br />Campbell River, BC V9W 6R4</p>
               </div>
               {/* TODO: update phone when received */}
               <div className="flex items-center gap-3">
