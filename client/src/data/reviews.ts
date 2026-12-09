@@ -25,7 +25,6 @@ export const REVIEWS: Review[] = [
     platform: "google",
     verified: true,
   },
-
   {
     id: "3",
     name: "Jessalyn Law",
