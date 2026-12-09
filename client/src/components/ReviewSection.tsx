@@ -1,6 +1,4 @@
 import { motion } from "framer-motion";
-import { Star } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import {
   Carousel,
   CarouselContent,
@@ -9,7 +7,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { ReviewCard } from "./ReviewCard";
-import { REVIEWS, REVIEW_STATS } from "@/data/reviews";
+import { REVIEWS } from "@/data/reviews";
 import Autoplay from "embla-carousel-autoplay";
 
 export function ReviewSection() {
@@ -25,63 +23,7 @@ export function ReviewSection() {
         >
           What our Customers Say
         </motion.h2>
-
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.1 }}
-          className="bg-white rounded-2xl p-6 md:p-8 mb-8 shadow-sm"
-        >
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="flex items-center gap-4">
-              <div className="flex items-baseline gap-2">
-                <span className="text-4xl font-bold">
-                  <span className="text-[#4285F4]">G</span>
-                  <span className="text-[#EA4335]">o</span>
-                  <span className="text-[#FBBC04]">o</span>
-                  <span className="text-[#4285F4]">g</span>
-                  <span className="text-[#34A853]">l</span>
-                  <span className="text-[#EA4335]">e</span>
-                </span>
-                <span className="text-2xl text-muted-foreground">Reviews</span>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-6">
-              <div className="flex flex-col items-center md:items-start">
-                <div className="text-4xl font-bold text-primary mb-1">
-                  {REVIEW_STATS.averageRating}
-                </div>
-                <div className="flex items-center gap-1 mb-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star
-                      key={i}
-                      className="w-5 h-5 fill-[#FBBC04] text-[#FBBC04]"
-                    />
-                  ))}
-                </div>
-                <div className="text-sm text-muted-foreground">
-                  ({REVIEW_STATS.totalReviews})
-                </div>
-              </div>
-
-              <Button
-                asChild
-                className="bg-[#4285F4] hover:bg-[#357ABD] text-white rounded-lg px-6"
-              >
-                <a
-                  href={REVIEW_STATS.reviewUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Review us on Google
-                </a>
-              </Button>
-            </div>
-          </div>
-        </motion.div>
-
+        
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
