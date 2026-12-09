@@ -48,7 +48,7 @@ export default function Contact() {
                   <p className="text-muted-foreground">
                     2-522 S Dogwood street
                     <br />
-                    Campbell River, BC V9W 6Y7
+                    Campbell River, BC V9W 6R4
                   </p>
                   <a
                     href="#"
@@ -84,19 +84,23 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="pt-8 border-t border-border">
-              <h3 className="font-serif font-bold text-primary mb-4">
-                Clinic Hours
-              </h3>
-              <div className="grid grid-cols-2 gap-4 text-sm text-muted-foreground">
-                <div>Tuesday - Saturday</div>
-                <div className="text-right">9:00 AM - 7:00 PM</div>
-                <div>Sunday</div>
-                <div className="text-right">10:00 AM - 4:00 PM</div>
-                <div>Monday</div>
-                <div className="text-right">Closed</div>
-              </div>
-            </div>
+                        <div className="pt-8 border-t border-border">
+                          <h3 className="font-serif font-bold text-primary mb-4">
+                          Clinic Hours
+                          </h3>
+                          <p className="text-sm text-muted-foreground">
+  By appointment only. Please visit our{" "}
+                          <a
+                            href="https://eywamassage.janeapp.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-secondary font-medium hover:underline"
+                        >
+                          online booking page
+                          </a>{" "}
+                            for current availability.
+                          </p>
+                        </div>
           </div>
         </div>
 

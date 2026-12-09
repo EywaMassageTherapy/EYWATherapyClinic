@@ -26,18 +26,6 @@ export const REVIEWS: Review[] = [
     verified: true,
   },
   {
-    id: "2",
-    name: "Katherine van der Gracht",
-    initials: "KG",
-    avatarColor: "#34495E",
-    timeAgo: "2 years ago",
-    rating: 5,
-    excerpt:
-      "Best RMT in BC, by far. Olena provides excellent service and made a flawless experience. Highly recommend.",
-    platform: "google",
-    verified: true,
-  },
-  {
     id: "3",
     name: "Jessalyn Law",
     initials: "JL",
@@ -108,10 +96,3 @@ export const REVIEWS: Review[] = [
     verified: true,
   },
 ];
-
-export const REVIEW_STATS = {
-  averageRating: 4.9,
-  totalReviews: 20,
-  platform: "google" as const,
-  reviewUrl: "https://share.google/sqTXkm1A77EUgFdOo",
-};
