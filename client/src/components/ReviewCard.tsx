@@ -48,8 +48,7 @@ export function ReviewCard({ review }: ReviewCardProps) {
       <CardContent className="pb-6">
         <p className="text-sm text-muted-foreground leading-relaxed mb-3">
           {review.excerpt}
-        </p>
-      
+        </p>      
         <div className="flex items-center gap-2 mt-4 pt-4 border-t">
           <GoogleLogo />
           <span className="text-xs text-muted-foreground">
